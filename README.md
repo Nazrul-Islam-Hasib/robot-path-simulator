@@ -69,5 +69,19 @@ npm run build
 npm run test
 ```
 
+## 🌐 Deployment (GitHub Pages)
+
+This project is configured for automated deployment to **GitHub Pages** using GitHub Actions.
+
+### 1. Configuration
+- The `base` path in `vite.config.ts` is set to `/robot-path-simulator/`. If you rename your repository, update this value to match.
+- A GitHub Action workflow is located at `.github/workflows/deploy.yml`.
+
+### 2. Manual Setup
+1. Go to your GitHub repository **Settings**.
+2. Navigate to **Pages** in the left sidebar.
+3. Under **Build and deployment > Source**, select **GitHub Actions**.
+4. Once you push changes to the `main` branch, the workflow will automatically build and deploy the app.
+
 ## 📝 License
 This project is for demonstration and analysis of robotics path planning and simulation.
